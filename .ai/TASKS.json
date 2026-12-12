@@ -1,0 +1,18 @@
+{
+  "version": "1.0",
+  "project": "NitroRAMControl",
+  "scope": "Gerenciamento de memória e telemetria Windows.",
+  "tasks": [
+    {
+      "id": "RAM-001",
+      "title": "Auditar interface e coleta de memória; testar regressões no Windows",
+      "status": "open",
+      "owner": "claude",
+      "acceptance": [
+        "Verificar leitura das métricas e estados N/D",
+        "Testar proteção de processos e autorização de fechamento",
+        "Registrar resultados reais, sem prometer ganhos de FPS"
+      ]
+    }
+  ]
+}
